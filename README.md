@@ -1,10 +1,10 @@
-# 🎬 Netflix Data Explorer
+# Netflix Data Explorer
 
 An interactive data analysis and visualization dashboard built with Python and Streamlit.
 
 Netflix Data Explorer allows users to upload their own CSV datasets or import data directly from a URL, explore the data, apply filters, and generate interactive visualizations.
 
-## 🚀 Features
+## Features
 
 - **CSV Upload:** Upload datasets directly from your computer.
 - **Import from URL:** Load CSV datasets using a direct URL.
@@ -20,7 +20,7 @@ Netflix Data Explorer allows users to upload their own CSV datasets or import da
 - **Data Explorer:** Preview filtered records and inspect column information and missing values.
 - **CSV Export:** Download filtered datasets as CSV files.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Streamlit
@@ -28,7 +28,7 @@ Netflix Data Explorer allows users to upload their own CSV datasets or import da
 - Matplotlib
 - Seaborn
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 NetflixAnalytics/
@@ -38,7 +38,7 @@ NetflixAnalytics/
 └── .gitignore
 ```
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 1. Clone the repository:
 
@@ -64,11 +64,11 @@ streamlit run app.py
 
 5. Open the local URL provided in your terminal.
 
-## 🌐 Live Application
+##  Live Application
 
 The application will be published using Streamlit Community Cloud.
 
-**Live Demo:** Add your Streamlit application URL here after deployment.
+**Live Demo:** ->
 
 ## 🎯 Project Goal
 
